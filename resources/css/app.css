@@ -1,0 +1,231 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body {
+    margin: 0;
+    background: #f5f3ef;
+    color: #24211e;
+    font-family: var(--font-sans);
+}
+
+a {
+    color: #6b3f24;
+}
+
+.container {
+    width: min(1120px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.site-header {
+    background: #211b17;
+    color: white;
+}
+
+.header-content,
+.site-header nav,
+.page-heading,
+.form-actions,
+.search-form,
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header-content,
+.page-heading {
+    justify-content: space-between;
+}
+
+.header-content {
+    min-height: 4rem;
+}
+
+.site-header a,
+.link-button {
+    color: inherit;
+}
+
+.brand {
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-header nav a,
+.link-button {
+    text-decoration: none;
+}
+
+.page-content {
+    padding-block: 2rem;
+}
+
+.panel {
+    padding: 1.5rem;
+    border: 1px solid #e5dfd8;
+    border-radius: .75rem;
+    background: white;
+    box-shadow: 0 2px 8px #211b170a;
+}
+
+.auth-panel,
+.form-panel {
+    max-width: 38rem;
+    margin-inline: auto;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.field {
+    display: grid;
+    gap: .4rem;
+    margin-block: 1rem;
+}
+
+input,
+select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 2.7rem;
+    padding: .55rem .7rem;
+    border: 1px solid #c9c1b9;
+    border-radius: .35rem;
+    background: white;
+    color: inherit;
+    font: inherit;
+}
+
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    margin-block: 1rem;
+}
+
+.checkbox-field input {
+    width: auto;
+    min-height: auto;
+}
+
+.button {
+    display: inline-block;
+    padding: .65rem 1rem;
+    border: 0;
+    border-radius: .35rem;
+    background: #6b3f24;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button-secondary {
+    background: #e9e4de;
+    color: #302821;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.link-button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.danger-link,
+.field-error {
+    color: #a32121;
+}
+
+.search-form {
+    max-width: 38rem;
+    margin-block: 1rem;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: .8rem;
+    border-bottom: 1px solid #eee9e4;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+.pagination {
+    padding-top: 1rem;
+}
+
+.notice {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: .4rem;
+}
+
+.notice p {
+    margin-top: 0;
+}
+
+.notice-success {
+    background: #e7f4e8;
+    color: #235b2b;
+}
+
+.notice-error {
+    background: #fbe9e7;
+    color: #7d2420;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 640px) {
+    .header-content,
+    .site-header nav,
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-block: .75rem;
+    }
+
+    .search-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
