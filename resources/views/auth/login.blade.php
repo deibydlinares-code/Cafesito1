@@ -7,7 +7,7 @@
         <div class="col-12 col-md-8 col-lg-5">
             <section class="card shadow-sm mt-4">
                 <div class="card-body p-4">
-                    <h1 class="h3">Iniciar sesión</h1>
+                    <h1 class="h3">Entrar al sistema</h1>
                     <p class="text-secondary">Accede con tu cuenta de Café BLCK CO.</p>
                     <form action="{{ route('login.store') }}" method="POST">
                         @csrf
@@ -25,7 +25,6 @@
                         </div>
                         <button class="btn btn-primary" type="submit">Entrar</button>
                     </form>
-                    <p class="mt-3 mb-0">¿No tienes una cuenta? <a href="{{ route('register') }}">Regístrate</a>.</p>
                 </div>
             </section>
         </div>

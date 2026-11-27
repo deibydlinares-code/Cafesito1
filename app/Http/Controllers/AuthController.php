@@ -26,7 +26,7 @@ class AuthController extends Controller
             'activo' => true,
         ], $request->boolean('remember'))) {
             return back()
-                ->withErrors(['email' => 'Las credenciales no son válidas.'])
+                ->withErrors(['email' => 'Las credenciales no son válidas DEIBYD'])
                 ->onlyInput('email');
         }
 

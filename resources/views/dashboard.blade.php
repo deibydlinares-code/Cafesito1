@@ -1,4 +1,4 @@
-@extends('layouts.app')
+git restore resources/views/dashboard.blade.php@extends('layouts.app')
 
 @section('title', 'Panel')
 
